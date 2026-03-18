@@ -31,3 +31,37 @@ Applications
 Author
 
 Joseph Mbui – Electrical Engineering
+┌──────────────────────┐
+        │   Industrial Motor   │
+        └─────────┬────────────┘
+                  │
+        ┌─────────▼───────────┐
+        │     Sensors Layer    │
+        │----------------------│
+        │ Current Sensor       │
+        │ Voltage Sensor       │
+        │ Temperature Sensor   │
+        │ Vibration Sensor     │
+        └─────────┬───────────┘
+                  │
+        ┌─────────▼───────────┐
+        │ Signal Conditioning  │
+        │ (Filters, Scaling)   │
+        └─────────┬───────────┘
+                  │
+        ┌─────────▼───────────┐
+        │ Microcontroller /    │
+        │ PLC (Processing Unit)│
+        └─────────┬───────────┘
+                  │
+        ┌─────────▼───────────┐
+        │ Fault Classifier     │
+        │ (Rules / AI Model)   │
+        └─────────┬───────────┘
+                  │
+     ┌────────────┼─────────────┐
+     │            │             │
+┌────▼────┐  ┌────▼────┐  ┌────▼────┐
+│  LCD    │  │  Alarm  │  │  Relay  │
+│ Display │  │ Buzzer  │  │ Shutdown│
+└─────────┘  └─────────┘  └─────────┘
